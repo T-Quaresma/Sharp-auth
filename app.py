@@ -3,6 +3,7 @@ from flask_cors import CORS
 from flask import request, make_response
 import requests, jwt, os
 from pydantic import BaseModel
+from typing import Optional
 from datetime import datetime, timedelta, timezone
 
 MAIN_API_URL = os.getenv(
@@ -18,6 +19,7 @@ class registerSchema(BaseModel):
     name: str
     email: str
     senha: str
+    image: Optional[str] = None
 
 info = Info(title="Sharp Authentication API", version="1.0.0")
 
@@ -39,7 +41,8 @@ def register(body: registerSchema):
                              json={
                                  "name": body.name,
                                  "email": body.email,
-                                 "senha": body.senha
+                                 "senha": body.senha,
+                                 "image": body.image
                              } )
     return response.json(), response.status_code
 
