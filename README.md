@@ -1,6 +1,4 @@
-# agenda-compartilhada-apisecundaria (SHARP)
-
-Repositorio criado para o desenvolvimento da API de autenticação do projeto SHARP - MVP Full Stack.
+# SHARP
 
 ## Title: SHARP Authentication API
 
@@ -15,6 +13,19 @@ This API is responsible for user authentication and session management.
 It communicates with the SHARP Principal API to register users and verify user credentials. After a successful login, the Authentication API creates JWT access and refresh tokens that are stored in HTTP-only cookies.
 
 The API also provides routes for token validation, token refresh and logout.
+
+I------------------------------------------------------------------------------------------I
+
+## About SHARP
+
+This repository contains the Authentication API of SHARP,
+responsible for user authentication, JWT generation,
+token validation, and session management.
+
+For the complete project overview, architecture, demonstration,
+screenshots, and related repositories, visit:
+
+**[SHARP — Main Project Repository](https://github.com/T-Quaresma/sharp)**
 
 I------------------------------------------------------------------------------------------I
 
