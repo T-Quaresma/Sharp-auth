@@ -18,6 +18,19 @@ The API also provides routes for token validation, token refresh and logout.
 
 I------------------------------------------------------------------------------------------I
 
+## About SHARP
+
+This repository contains the Authentication API of SHARP,
+responsible for user authentication, JWT generation,
+token validation, and session management.
+
+For the complete project overview, architecture, demonstration,
+screenshots, and related repositories, visit:
+
+**[SHARP — Main Project Repository](https://github.com/T-Quaresma/sharp)**
+
+I------------------------------------------------------------------------------------------I
+
 ## Development Tools
 
 Python 3.14
